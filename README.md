@@ -65,11 +65,11 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 | 26 | Search for MH370 resumes in the Indian Ocean | Reuters, DW, Newsweek |
 | 27 | IMF staff-level deal on a $1.6bn tranche for Ukraine | Bloomberg, Kyiv Independent |
 | 28 | Ukrainian drones strike a factory in Russia's Tver region | Reuters |
-| 29 | Iran starts motorcycle licences for women | Al Jazeera, US News (Reuters) |
+| 29 | Mexico: soldiers kill 8 suspected gunmen in Sinaloa | EFE (via Demócrata), Antigua News |
 | 30 | Euro 2028 qualifying draw held in Belfast | UEFA, France 24, Sports Illustrated |
 | 31 | Tottenham 1-1 Arsenal | Arsenal.com, BBC, NBC Sports |
 | 32 | World Championship Game 10 drawn; Sindarov leads Gukesh 6-4 | Times of India, Rediff, ChessBase |
-| 33 | Cheptegei wins the Shanghai Marathon, his first | World Athletics, ESPN, Olympics.com |
+| 33 | South Africa: Transnet declares force majeure at 5 container terminals after a cyberattack | TRT, Bloomberg, EWN, The National (SA) |
 
 Left out as not 6 December news: the Iranian tanker fires, the Reko Diq mine attack, the China tunnel fire, the Fort
 Hood execution and the Kaniv dam strike (all Saturday 5 Dec), and the US F-16 loss near Hormuz (Friday 4 Dec).

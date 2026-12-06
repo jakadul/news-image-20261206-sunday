@@ -23,12 +23,12 @@ h1 em { font-style: normal; color: #ffc857; }
 .tl svg { display: block; }
 
 .leads, .row { display: grid; gap: 7px; margin: 6px 10px 0; }
-.leads { grid-template-columns: repeat(3, 1fr); height: 226px; }
-.row { grid-template-columns: repeat(5, 1fr); height: 166px; }
+.leads { grid-template-columns: repeat(3, 1fr); height: 238px; }
+.row { grid-template-columns: repeat(5, 1fr); height: 160px; }
 .card { background: #fff; border: 1px solid #cbc2ac; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 .art { position: relative; flex: none; line-height: 0; }
-.lead .art { height: 66px; }
-.panel .art { height: 52px; }
+.lead .art { height: 76px; }
+.panel .art { height: 60px; }
 .art svg { width: 100%; height: 100%; display: block; }
 .no { position: absolute; left: 5px; top: 5px; width: 25px; height: 25px; border-radius: 50%; background: #b3261e; color: #fff;
   border: 2px solid #fff; font-size: 13px; font-weight: 900; line-height: 21px; text-align: center; }
@@ -50,7 +50,7 @@ h1 em { font-style: normal; color: #ffc857; }
 .panel .badge { font-size: 13px; padding: 1px 4px; }
 .badge { color: #fff; font-size: 13px; font-weight: 800; padding: 2px 5px; border-radius: 3px; line-height: 1.1; white-space: nowrap; }
 
-.bottom { display: flex; gap: 7px; margin: 6px 10px 0; height: 198px; }
+.bottom { display: flex; gap: 7px; margin: 6px 10px 0; height: 196px; }
 .map { width: 352px; flex: none; background: #fff; border: 1px solid #cbc2ac; border-radius: 6px; padding: 3px 4px; }
 .maph { font-size: 14px; font-weight: 900; color: #13213a; margin-bottom: 3px; white-space: nowrap; }
 .maph span { font-size: 13px; font-weight: 600; color: #4d525b; margin-left: 4px; }
@@ -58,7 +58,7 @@ h1 em { font-style: normal; color: #ffc857; }
 .also { flex: 1; min-width: 0; background: #13213a; color: #fff; border-radius: 6px; padding: 4px 10px; overflow: hidden; }
 .alsoh { font-size: 14px; font-weight: 900; color: #ffc857; margin-bottom: 1px; }
 .also ul { list-style: none; columns: 2; column-gap: 12px; }
-.also li { font-size: 13px; line-height: 1.09; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; break-inside: avoid; }
+.also li { font-size: 13.5px; line-height: 1.22; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; break-inside: avoid; }
 .also li b { color: #ffc857; margin-right: 3px; }
 .also li i { color: #a9b8cf; font-style: normal; }
 .bn { display: inline-block; min-width: 21px; color: #9fb3d1; font-weight: 800; }

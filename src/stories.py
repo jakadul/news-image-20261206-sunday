@@ -18,12 +18,12 @@ LEADS = [
     dict(n=2, scene="knesset", tag="NEW GOVERNMENT", place="Israel", beat="Politics",
          head="Eisenkot moves to oust Netanyahu",
          body="He tells President Herzog he has formed a government; a Knesset vote is due this week.",
-         why="Would end Netanyahu's era.",
+         why="Knesset must still approve it.",
          src="Haaretz · CNN · Axios", status="CONFIRMED", lon=35.2, lat=31.8),
-    dict(n=3, scene="ebola", tag="AID DRIVERS KILLED", place="DR Congo", beat="Health",
+    dict(n=3, scene="ebola", tag="2 DRIVERS KILLED", place="DR Congo", beat="Health",
          head="War is wrecking Congo's Ebola fight",
          body="WHO's Tedros: 2 drivers hauling Ebola supplies killed overnight.",
-         why="The outbreak may spiral.",
+         why="6,000+ dead, 12,200 cases.",
          src="Reuters · BBC", status="OFFICIAL", lon=29.5, lat=1.0),
 ]
 
@@ -67,7 +67,7 @@ PANELS = [
          src="AP · AJ", status="CONFIRMED", lon=-79.6, lat=0.6),
     dict(n=13, scene="f1", tag="VERSTAPPEN WINS", place="Abu Dhabi", beat="F1",
          head="Verstappen steals the finale",
-         body="Late pass on Piastri; Antonelli 3rd.",
+         body="Wins after passing Piastri late.",
          src="Reuters · F1", status="CONFIRMED", lon=54.6, lat=24.47),
 ]
 
@@ -88,15 +88,11 @@ BRIEFS = [
     (26, "MH370", "Sea search resumes", "Reuters", 95.0, -33.0, "Oceania"),
     (27, "Ukraine", "IMF deal for $1.6bn", "Bloomberg", 30.5, 50.45, "Europe"),
     (28, "Russia", "Drones hit Tver factory", "Reuters", 35.9, 56.86, "Europe"),
-    (29, "Iran", "Women get motorbike licences", "AJ", 51.39, 35.69, "Asia"),
+    (29, "Mexico", "Troops kill 8 in Sinaloa", "EFE", -107.4, 24.8, "N. America"),
     (30, "Euro 2028", "Qualifying draw held", "UEFA", -5.93, 54.6, "Europe"),
     (31, "England", "Spurs 1-1 Arsenal in derby", "BBC", -0.07, 51.6, "Europe"),
     (32, "Chess", "Sindarov leads 6-4", "FIDE", 6.18, 46.22, "Europe"),
-    (33, "China", "Cheptegei wins Shanghai", "WA", 121.47, 31.23, "Asia"),
-    (34, "S. Africa", "Hack: Transnet force majeure", "TRT", 31.03, -29.86, "Africa"),
-    (35, "Mexico", "Troops kill 8 in Sinaloa clash", "EFE", -107.4, 24.8, "N. America"),
-    (36, "Banking", "StanChart digital outage", "CNA", 103.85, 1.29, "Asia"),
-    (37, "Spain", "Deriba, Ngetich win Valencia", "WA", -0.38, 39.47, "Europe"),
+    (33, "S. Africa", "Hack: Transnet force majeure", "TRT", 31.03, -29.86, "Africa"),
 ]
 
 # Shown in the "date check" strip: big stories some round-ups run, left out here as not 6 Dec news.
@@ -129,8 +125,8 @@ FIELDS = {"War", "Yemen war", "Health", "Politics", "Election", "Attacks", "Conf
           "Disaster", "F1", "Justice", "Diplomacy", "Economy", "Sport", "Rights", "Aviation"}
 BRIEF_FIELD = {14: "War", 15: "Religion", 16: "Politics", 17: "Disaster", 18: "Election", 19: "Election",
                20: "Justice", 21: "Politics", 22: "Disaster", 23: "Disaster", 24: "Security", 25: "Business",
-               26: "Aviation", 27: "Economy", 28: "War", 29: "Rights", 30: "Sport", 31: "Sport", 32: "Sport",
-               33: "Sport", 34: "Cyber", 35: "Crime", 36: "Business", 37: "Sport"}
+               26: "Aviation", 27: "Economy", 28: "War", 29: "Crime", 30: "Sport", 31: "Sport", 32: "Sport",
+               33: "Cyber"}
 
 
 def coverage():

@@ -12,7 +12,7 @@ from worldmap import world_map  # noqa: E402
 esc = html.escape
 STATUS_COLOUR = {"CONFIRMED": "#1b7a3d", "OFFICIAL": "#1f4e8c", "REPORTED": "#a85d00", "CLAIM": "#6a3d9a"}
 INK = ["#b3261e", "#1b7a3d", "#c45a00", "#6a3d9a", "#1f4e8c", "#0f6e74"]
-LEAD_ART, PANEL_ART, MAP_SIZE = (330, 66), (196, 52), (342, 174)
+LEAD_ART, PANEL_ART, MAP_SIZE = (330, 76), (196, 60), (342, 170)
 
 
 def badge(status):
@@ -55,9 +55,9 @@ def lead_card(s):
 def panel_card(s):
     return (f'<article class="card panel"><div class="art">{SCENES[s["scene"]](*PANEL_ART)}'
             f'<span class="no">{s["n"]}</span><span class="tag">{esc(s["tag"])}</span>'
-            f'</div><div class="txt"><div class="kick">{esc(s["place"])} · {esc(s["beat"])}</div>'
-            f'<h2>{esc(s["head"])}</h2><p>{esc(s["body"])}</p>'
-            f'<div class="foot"><span class="src">{esc(s["src"])}</span>{badge(s["status"])}</div></div></article>')
+            f'<span class="artsrc">{esc(s["src"])}</span><span class="artbadge">{badge(s["status"])}</span></div>'
+            f'<div class="txt"><div class="kick">{esc(s["place"])} · {esc(s["beat"])}</div>'
+            f'<h2>{esc(s["head"])}</h2><p>{esc(s["body"])}</p></div></article>')
 
 
 def page():
